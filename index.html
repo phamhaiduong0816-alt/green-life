@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Môi Trường Xanh – Green Earth" />
+
+  <title>Môi Trường Xanh – Green Earth</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Bỏ qua đến nội dung</a>
+
+  <!-- NAVIGATION -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Điều hướng chính">
+      <a class="brand" href="#home" aria-label="Green Earth">
+        <span class="brand-icon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></span>
+        <span class="brand-text">
+          <span class="brand-title">Green Earth</span>
+          <span class="brand-sub">Môi Trường Xanh</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" data-menu-button>
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+      </button>
+
+      <div class="nav-links" data-menu>
+        <a class="nav-link" href="#home" data-navlink>Trang chủ</a>
+        <a class="nav-link" href="#about" data-navlink>Giới thiệu</a>
+        <a class="nav-link" href="#co2" data-navlink>Tính CO2</a>
+        <a class="nav-link" href="#donate" data-navlink>Quyên góp</a>
+        <a class="nav-link" href="#news" data-navlink>Tin tức môi trường</a>
+        <a class="nav-link" href="#contact" data-navlink>Liên hệ</a>
+
+        <div class="nav-cta">
+          <a class="btn btn-primary btn-ripple" href="#donate" data-ripple>Ủng hộ ngay</a>
+        </div>
+      </div>
+
+  <!-- Mobile overlay -->
+      <div class="menu-overlay" data-menu-overlay hidden></div>
+    </nav>
+  </header>
+
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <div class="hero-badge reveal">
+              <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+              <span>Hành động ngay hôm nay</span>
+            </div>
+
+            <h1 class="hero-title reveal">Hành động xanh cho tương lai</h1>
+            <p class="hero-desc reveal">
+              Cùng Green Earth lan tỏa lối sống xanh: giảm CO2, tiết kiệm năng lượng, bảo vệ đại dương và trồng nhiều cây hơn.
+              Mỗi lựa chọn nhỏ đều tạo ra thay đổi lớn.
+            </p>
+
+            <div class="hero-actions reveal">
+              <a class="btn btn-primary btn-ripple" href="#co2" data-ripple>Bắt đầu ngay</a>
+              <a class="btn btn-ghost btn-ripple" href="#about" data-ripple>Tìm hiểu thêm</a>
+            </div>
+
+            <div class="hero-meta reveal">
+              <div class="meta-item">
+                <span class="meta-icon"><i class="fa-solid fa-chart-line"></i></span>
+                <div>
+                  <div class="meta-title">Tính CO2 nhanh</div>
+                  <div class="meta-sub">Theo công thức chuẩn</div>
+                </div>
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon"><i class="fa-solid fa-hand-holding-heart"></i></span>
+                <div>
+                  <div class="meta-title">Quyên góp minh bạch</div>
+                  <div class="meta-sub">Cộng dồn theo thời gian</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right reveal">
+            <div class="hero-card">
+              <div class="hero-card-top">
+                <div class="hero-card-icon"><i class="fa-solid fa-globe"></i></div>
+                <div>
+                  <div class="hero-card-title">Green Earth</div>
+                  <div class="hero-card-sub">Bảo vệ hành tinh xanh</div>
+                </div>
+              </div>
+
+              <div class="hero-card-stats">
+                <div class="stat">
+                  <div class="stat-num" data-counter data-target="1200">0</div>
+                  <div class="stat-label">Cây đã trồng</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-num" data-counter data-target="980">0</div>
+                  <div class="stat-label">Kg CO2 giảm</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-num" data-counter data-target="320">0</div>
+                  <div class="stat-label">Người tham gia</div>
+                </div>
+              </div>
+
+              <div class="hero-card-progress">
+                <div class="progress-top">
+                  <span>Tiến độ chiến dịch</span>
+                  <span class="progress-val">60%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 60%"></div>
+                </div>
+              </div>
+
+              <div class="hero-card-hint">
+                <i class="fa-regular fa-circle-check"></i>
+                <span>Hãy bắt đầu tính CO2 và đóng góp ngay!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Giới thiệu về bảo vệ môi trường</h2>
+          <p class="section-sub">Những hành động nhỏ, lặp đi lặp lại mỗi ngày sẽ tạo ra tác động bền vững.</p>
+        </div>
+
+        <div class="grid grid-4">
+          <article class="card feature reveal">
+            <div class="card-icon"><i class="fa-solid fa-recycle"></i></div>
+            <h3 class="card-title">Giảm rác thải</h3>
+            <p class="card-desc">Tái sử dụng, phân loại rác và hạn chế đồ nhựa dùng một lần.</p>
+          </article>
+
+          <article class="card feature reveal">
+            <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3 class="card-title">Tiết kiệm năng lượng</h3>
+            <p class="card-desc">Giảm lãng phí điện bằng thói quen sử dụng thông minh.</p>
+          </article>
+
+          <article class="card feature reveal">
+            <div class="card-icon"><i class="fa-solid fa-tree"></i></div>
+            <h3 class="card-title">Trồng cây xanh</h3>
+            <p class="card-desc">Tăng mảng xanh giúp hấp thụ CO2 và cải thiện hệ sinh thái.</p>
+          </article>
+
+          <article class="card feature reveal">
+            <div class="card-icon"><i class="fa-solid fa-fish"></i></div>
+            <h3 class="card-title">Bảo vệ đại dương</h3>
+            <p class="card-desc">Giữ biển sạch, giảm ô nhiễm nhựa để bảo vệ sinh vật biển.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CO2 CALCULATOR -->
+    <section class="section section-alt" id="co2">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Tính CO2 thải ra</h2>
+          <p class="section-sub">Nhập dữ liệu của bạn để ước tính lượng CO2 mỗi tháng.</p>
+        </div>
+
+        <div class="grid grid-2">
+          <div class="card glass reveal">
+            <h3 class="form-title"><i class="fa-solid fa-calculator"></i> Bộ tính CO2</h3>
+
+            <form id="co2Form" class="form" novalidate>
+              <label class="field">
+                <span class="label">Số km đi xe mỗi ngày</span>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-road input-icon" aria-hidden="true"></i>
+                  <input id="km" name="km" type="number" min="0" step="0.1" placeholder="VD: 12" required />
+                </div>
+                <span class="error" data-error-for="km" aria-live="polite"></span>
+              </label>
+
+              <label class="field">
+                <span class="label">Số giờ dùng điện</span>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-battery-half input-icon" aria-hidden="true"></i>
+                  <input id="hours" name="hours" type="number" min="0" step="0.1" placeholder="VD: 4" required />
+                </div>
+                <span class="error" data-error-for="hours" aria-live="polite"></span>
+              </label>
+
+              <label class="field">
+                <span class="label">Số túi nilon dùng mỗi tuần</span>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-bag-shopping input-icon" aria-hidden="true"></i>
+                  <input id="bags" name="bags" type="number" min="0" step="1" placeholder="VD: 6" required />
+                </div>
+                <span class="error" data-error-for="bags" aria-live="polite"></span>
+              </label>
+
+              <div class="form-actions">
+                <button class="btn btn-primary btn-ripple" type="submit" data-ripple>
+                  <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+                  Tính ngay
+                </button>
+                <button class="btn btn-soft btn-ripple" type="button" id="co2Reset" data-ripple>
+                  Làm mới
+                </button>
+              </div>
+
+              <p class="form-note">
+                Công thức: Xe <b>km × 0.21</b> · Điện <b>giờ × 0.5</b> · Túi nilon <b>số lượng × 0.05</b>
+                (ước tính theo khoảng 30 ngày / tháng)
+              </p>
+            </form>
+          </div>
+
+          <div class="card glass reveal">
+            <h3 class="form-title"><i class="fa-solid fa-chart-pie"></i> Kết quả</h3>
+
+            <div class="result">
+              <div class="result-main">
+                <div class="result-value">
+                  <span class="result-num" id="co2ResultNum">0</span>
+                  <span class="result-unit">kg CO2</span>
+                </div>
+                <div class="result-badge" id="co2ResultLevel">—</div>
+              </div>
+
+              <div class="result-progress">
+                <div class="progress-top">
+                  <span>Mức độ phát thải</span>
+                  <span class="progress-val" id="co2ProgressVal">0%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                  <div class="progress-bar" id="co2ProgressBar" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div class="result-tips" id="co2Tips">
+                <div class="tip">
+                  <i class="fa-solid fa-sparkles"></i>
+                  <span>Nhập thông tin để xem mức độ và gợi ý.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DONATE -->
+    <section class="section" id="donate">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Ủng hộ môi trường</h2>
+          <p class="section-sub">Đóng góp giúp tăng mảng xanh và giảm phát thải. Tổng tiền được cộng dồn tự động.</p>
+        </div>
+
+        <div class="grid grid-2">
+          <div class="card glass reveal">
+            <h3 class="form-title"><i class="fa-solid fa-hand-holding-dollar"></i> Quyên góp</h3>
+
+            <form id="donateForm" class="form" novalidate>
+              <label class="field">
+                <span class="label">Số tiền muốn quyên góp (VNĐ)</span>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-wallet input-icon" aria-hidden="true"></i>
+                  <input id="donateAmount" name="amount" type="number" min="0" step="5000" placeholder="VD: 200000" required />
+                </div>
+                <span class="error" data-error-for="amount" aria-live="polite"></span>
+              </label>
+
+              <fieldset class="field">
+                <legend class="label">Mục đích</legend>
+                <div class="radio-grid" role="radiogroup" aria-label="Chọn mục đích quyên góp">
+                  <label class="radio">
+                    <input type="radio" name="purpose" value="tree" checked />
+                    <span><i class="fa-solid fa-tree"></i> Trồng cây</span>
+                  </label>
+                  <label class="radio">
+                    <input type="radio" name="purpose" value="sea" />
+                    <span><i class="fa-solid fa-water"></i> Làm sạch biển</span>
+                  </label>
+                  <label class="radio">
+                    <input type="radio" name="purpose" value="recycle" />
+                    <span><i class="fa-solid fa-recycle"></i> Tái chế rác</span>
+                  </label>
+                  <label class="radio">
+                    <input type="radio" name="purpose" value="animal" />
+                    <span><i class="fa-solid fa-paw"></i> Bảo vệ động vật</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form-actions">
+                <button class="btn btn-primary btn-ripple" type="submit" data-ripple>
+                  <i class="fa-solid fa-heart"></i>
+                  Ủng hộ ngay
+                </button>
+              </div>
+
+              <p class="form-note">Bằng cách quyên góp, bạn đang chung tay giảm tác động môi trường.</p>
+            </form>
+          </div>
+
+          <div class="card glass reveal">
+            <h3 class="form-title"><i class="fa-solid fa-bullseye"></i> Tiến độ & Thống kê</h3>
+
+            <div class="donate-summary">
+              <div class="summary-row">
+                <div class="summary-label">Tổng tiền quyên góp</div>
+                <div class="summary-value"><span id="donateTotal">0</span> <small>VNĐ</small></div>
+              </div>
+              <div class="summary-row">
+                <div class="summary-label">Mục tiêu (ví dụ)</div>
+                <div class="summary-value"><span id="donateTarget">20000000</span> <small>VNĐ</small></div>
+              </div>
+
+              <div class="result-progress">
+                <div class="progress-top">
+                  <span>Tiến độ</span>
+                  <span class="progress-val" id="donateProgressVal">0%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                  <div class="progress-bar" id="donateProgressBar" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div class="donate-toast" id="donateToast" aria-live="polite"></div>
+            </div>
+
+            <div class="grid grid-2 stats-mini" aria-label="Thống kê quyên góp">
+              <div class="mini-stat card-stat reveal">
+                <div class="mini-stat-icon"><i class="fa-solid fa-tree"></i></div>
+                <div class="mini-stat-body">
+                  <div class="mini-stat-label">Trồng cây</div>
+                  <div class="mini-stat-num" id="miniTree">0</div>
+                </div>
+              </div>
+              <div class="mini-stat card-stat reveal">
+                <div class="mini-stat-icon"><i class="fa-solid fa-water"></i></div>
+                <div class="mini-stat-body">
+                  <div class="mini-stat-label">Làm sạch biển</div>
+                  <div class="mini-stat-num" id="miniSea">0</div>
+                </div>
+              </div>
+              <div class="mini-stat card-stat reveal">
+                <div class="mini-stat-icon"><i class="fa-solid fa-recycle"></i></div>
+                <div class="mini-stat-body">
+                  <div class="mini-stat-label">Tái chế rác</div>
+                  <div class="mini-stat-num" id="miniRecycle">0</div>
+                </div>
+              </div>
+              <div class="mini-stat card-stat reveal">
+                <div class="mini-stat-icon"><i class="fa-solid fa-paw"></i></div>
+                <div class="mini-stat-body">
+                  <div class="mini-stat-label">Bảo vệ động vật</div>
+                  <div class="mini-stat-num" id="miniAnimal">0</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENV DASHBOARD -->
+    <section class="section section-alt" id="dashboard">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Thống kê môi trường</h2>
+          <p class="section-sub">Theo dõi hoạt động cộng đồng trên Green Earth.</p>
+        </div>
+
+        <div class="grid grid-4">
+          <div class="card stat-card reveal">
+            <div class="stat-icon"><i class="fa-solid fa-tree"></i></div>
+            <div class="stat-card-body">
+              <div class="stat-card-num" data-counter-anim id="dashTrees">0</div>
+              <div class="stat-card-label">Số cây đã trồng</div>
+            </div>
+          </div>
+
+          <div class="card stat-card reveal">
+            <div class="stat-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
+            <div class="stat-card-body">
+              <div class="stat-card-num" data-counter-anim id="dashCo2Reduced">0</div>
+              <div class="stat-card-label">Kg CO2 đã giảm</div>
+            </div>
+          </div>
+
+          <div class="card stat-card reveal">
+            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+            <div class="stat-card-body">
+              <div class="stat-card-num" data-counter-anim id="dashParticipants">0</div>
+              <div class="stat-card-label">Người tham gia</div>
+            </div>
+          </div>
+
+          <div class="card stat-card reveal">
+            <div class="stat-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+            <div class="stat-card-body">
+              <div class="stat-card-num" data-counter-anim id="dashDonations">0</div>
+              <div class="stat-card-label">Số tiền quyên góp</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section class="section" id="news">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Tin tức môi trường</h2>
+          <p class="section-sub">Cập nhật xu hướng và tin tức về khí hậu, năng lượng và lối sống xanh.</p>
+        </div>
+
+        <div class="grid grid-4">
+          <article class="card news-card reveal">
+            <img class="news-img" src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=900&q=60" alt="Biến đổi khí hậu" />
+            <div class="news-body">
+              <div class="news-tag"><i class="fa-solid fa-wind"></i> Khí hậu</div>
+              <h3 class="news-title">Biến đổi khí hậu: Vì sao cần hành động sớm?</h3>
+              <p class="news-desc">Hiểu rõ nguyên nhân, tác động và cách giảm phát thải hiệu quả.</p>
+              <div class="news-actions">
+                <button class="btn btn-soft btn-ripple" type="button" data-ripple data-news-open="climate">
+                  Xem thêm
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card news-card reveal">
+            <img class="news-img" src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=60" alt="Ô nhiễm nhựa" />
+            <div class="news-body">
+              <div class="news-tag"><i class="fa-solid fa-bottle-droplet"></i> Nhựa</div>
+              <h3 class="news-title">Ô nhiễm nhựa: Giảm ngay từ những thói quen nhỏ</h3>
+              <p class="news-desc">Từ túi nilon đến chai nhựa — biến lựa chọn thành thay đổi.</p>
+              <div class="news-actions">
+                <button class="btn btn-soft btn-ripple" type="button" data-ripple data-news-open="plastic">
+                  Xem thêm
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card news-card reveal">
+            <img class="news-img" src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=900&q=60" alt="Năng lượng tái tạo" />
+            <div class="news-body">
+              <div class="news-tag"><i class="fa-solid fa-solar-panel"></i> Năng lượng</div>
+              <h3 class="news-title">Năng lượng tái tạo: Lộ trình cho tương lai</h3>
+              <p class="news-desc">Tìm hiểu các giải pháp tiết kiệm năng lượng và phát thải thấp.</p>
+              <div class="news-actions">
+                <button class="btn btn-soft btn-ripple" type="button" data-ripple data-news-open="energy">
+                  Xem thêm
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card news-card reveal">
+            <img class="news-img" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=60" alt="Trồng rừng" />
+            <div class="news-body">
+              <div class="news-tag"><i class="fa-solid fa-seedling"></i> Rừng</div>
+              <h3 class="news-title">Trồng rừng: Hành trình phục hồi hệ sinh thái</h3>
+              <p class="news-desc">Cách trồng rừng đúng khoa học, phù hợp điều kiện địa phương.</p>
+              <div class="news-actions">
+                <button class="btn btn-soft btn-ripple" type="button" data-ripple data-news-open="forest">
+                  Xem thêm
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Gallery thiên nhiên</h2>
+          <p class="section-sub">Ngắm nhìn màu xanh và truyền cảm hứng hành động.</p>
+        </div>
+
+        <div class="gallery grid grid-3">
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1444089204302-3d3a0a3b3a1a?auto=format&fit=crop&w=900&q=60" alt="Rừng xanh" />
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=60" alt="Bầu trời" />
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=60" alt="Dòng sông" />
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1495567720989-cebdbdd97913?auto=format&fit=crop&w=900&q=60" alt="Cánh đồng" />
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=60" alt="Biển" />
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=60" alt="Bình minh" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Liên hệ</h2>
+          <p class="section-sub">Gửi thông tin để Green Earth kết nối và hỗ trợ bạn.</p>
+        </div>
+
+        <div class="grid grid-2">
+          <div class="card glass reveal">
+            <h3 class="form-title"><i class="fa-solid fa-envelope"></i> Form liên hệ</h3>
+
+            <form id="contactForm" class="form" novalidate>
+              <label class="field">
+                <span class="label">Họ tên</span>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-user input-icon" aria-hidden="true"></i>
+                  <input id="fullName" name="name" type="text" placeholder="VD: Nguyễn Văn A" required />
+                </div>
+                <span class="error" data-error-for="name" aria-live="polite"></span>
+              </label>
+
+              <label class="field">
+                <span class="label">Email</span>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-at input-icon" aria-hidden="true"></i>
+                  <input id="email" name="email" type="email" placeholder="VD: example@email.com" required />
+                </div>
+                <span class="error" data-error-for="email" aria-live="polite"></span>
+              </label>
+
+              <label class="field">
+                <span class="label">Nội dung</span>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-pen-nib input-icon" aria-hidden="true"></i>
+                  <textarea id="message" name="message" rows="5" placeholder="Bạn muốn chia sẻ gì về dự án xanh?" required></textarea>
+                </div>
+                <span class="error" data-error-for="message" aria-live="polite"></span>
+              </label>
+
+              <div class="form-actions">
+                <button class="btn btn-primary btn-ripple" type="submit" data-ripple>
+                  <i class="fa-solid fa-paper-plane"></i>
+                  Gửi ngay
+                </button>
+              </div>
+
+              <div class="success" id="contactSuccess" hidden>
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Gửi thành công! Green Earth sẽ phản hồi sớm.</span>
+              </div>
+            </form>
+          </div>
+
+          <div class="card glass reveal">
+            <h3 class="form-title"><i class="fa-solid fa-location-dot"></i> Thông tin</h3>
+            <p class="muted">
+              Green Earth đồng hành cùng cộng đồng trong các hoạt động giảm CO2, tái chế rác và trồng cây.
+              Nếu bạn muốn tham gia dự án hoặc hợp tác truyền thông, hãy gửi lời nhắn cho chúng tôi.
+            </p>
+
+            <ul class="info-list">
+              <li><i class="fa-solid fa-phone"></i> <span>Hotline: 1900 0000</span></li>
+              <li><i class="fa-solid fa-envelope"></i> <span>Email: hello@greenearth.vn</span></li>
+              <li><i class="fa-solid fa-location-dot"></i> <span>TP. Đà Nẵng • Việt Nam</span></li>
+            </ul>
+
+            <div class="contact-quote">
+              <i class="fa-solid fa-quote-left" aria-hidden="true"></i>
+              <blockquote>"Trái đất không cần lời hứa — chỉ cần hành động xanh mỗi ngày."</blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="brand-icon"><i class="fa-solid fa-seedling"></i></span>
+          <div>
+            <div class="footer-title">Green Earth</div>
+            <div class="footer-sub">Môi Trường Xanh</div>
+          </div>
+        </div>
+        <p class="footer-quote">"Hãy sống xanh để hành tinh luôn xanh."</p>
+      </div>
+
+      <div>
+        <h4 class="footer-head">Kết nối</h4>
+        <div class="social">
+          <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a class="social-btn" href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a class="social-btn" href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer-head">Điều hướng</h4>
+        <div class="footer-links">
+          <a href="#about">Giới thiệu</a>
+          <a href="#co2">Tính CO2</a>
+          <a href="#donate">Quyên góp</a>
+          <a href="#contact">Liên hệ</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© <span id="year"></span> Green Earth. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- News Modal -->
+  <div class="modal-backdrop" id="newsModalBackdrop" hidden></div>
+  <div class="modal" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="newsModalTitle" hidden>
+    <div class="modal-header">
+      <h3 class="modal-title" id="newsModalTitle">Tin tức</h3>
+      <button class="modal-close" type="button" aria-label="Đóng" id="newsModalClose">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="modal-body" id="newsModalBody"></div>
+    <div class="modal-footer">
+      <button class="btn btn-primary btn-ripple" type="button" id="newsModalOk" data-ripple>
+        Đã hiểu
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
